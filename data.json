@@ -1,8 +1,8 @@
 {
   "personal": {
     "name": "Ahmed Maher",
-    "profession": "Computer Science Student & Systems Tinkerer",
-    "tagline": "Repurposing Legacy Hardware & Exploring System Security",
+    "profession": "Digital Product Designer & Builder",
+    "tagline": "Designing & building websites, short videos, and Notion systems with modern AI tools",
     "background": "Linux Enthusiast | Hardware Revivalist | Security Researcher",
     "bio": "I’m the kind of person who can’t see a piece of old tech without wondering how to bring it back to life. My journey started with 'modding' a school tablet and fixing family phones, and it led me to building full-scale home servers from what others called 'junk' hardware.\n\nCurrently a 3rd-year Computer Science student at HTI, I refuse to be boxed into a single 'track.' I dive into Backend, explore Cyber Security, and mess around with Video Editing. To me, it’s not about the title; it’s about solving problems and understanding how technology works under the hood. If a system needs a workaround or an idea needs to be executed smartly and on a budget—I’m the one for the job.",
     "logo": "image/Logo Without BG.png",
@@ -11,7 +11,7 @@
     "github": "MedoMaher01",
     "linkedin": "x0maro",
     "siteUrl": "https://medomaher01.github.io/Portfolio-Project/index.html",
-    "description": "Professional portfolio of Ahmed Maher, a passionate Software Developer specializing in Full-Stack Development & Web Solutions.",
+    "description": "Ahmed Maher designs and builds digital products with modern AI tools — portfolio websites and landing pages, short-form video editing, and custom Notion systems. Available for freelance projects.",
     "keywords": "portfolio, web developer, projects, Ahmed Maher, Software Developer, Full-Stack Development"
   },
   "projectCategories": {

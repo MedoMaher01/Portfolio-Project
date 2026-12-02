@@ -19,8 +19,8 @@
     <link rel="icon" type="image/png" href="Image/Logo Without BG.png" />
     
     <!-- SEO Meta Tags (Will be updated by JavaScript) -->
-    <title>Ahmed Maher | Systems Tinkerer & CS Student</title>
-    <meta name="description" content="Computer Science student at HTI specializing in systems tinkering, Linux administration, and security research. Passionate about reviving legacy hardware and building custom solutions under the hood." />
+    <title>Ahmed Maher | Digital Product Designer & Builder</title>
+    <meta name="description" content="Ahmed Maher designs and builds digital products with modern AI tools — portfolio websites and landing pages, short-form video editing, and custom Notion systems. Available for freelance projects." />
     <meta name="keywords" content="Ahmed Maher, HTI, Computer Science, Systems Tinkerer, Linux, Cyber Security, Home Server, Hardware Revival, Portfolio, Egypt, Vanilla JavaScript" />
     <meta name="author" content="Ahmed Maher" />
     <meta name="robots" content="index, follow" />
@@ -28,14 +28,14 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://medomaher01.github.io/Portfolio-Project/" />
-    <meta property="og:title" content="Ahmed Maher | Building & Securing Systems Under the Hood" />
-    <meta property="og:description" content="Exploring the intersection of software development and security. Check out my projects, from hacking tablets to building home servers." />
+    <meta property="og:title" content="Ahmed Maher | Digital Product Designer & Builder" />
+    <meta property="og:description" content="Websites & portfolios, short-form video editing, and Notion systems — designed and built with modern AI tools. Let's work together." />
 <meta property="og:image" content="https://medomaher01.github.io/Portfolio-Project/Image/Logo.png">    
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content="https://medomaher01.github.io/Portfolio-Project/">
-    <meta property="twitter:title" content="Ahmed Maher | Systems Tinkerer" />
-    <meta property="twitter:description" content="CS Student at HTI. I build home servers from &quot;junk&quot; hardware and explore system security." />
+    <meta property="twitter:title" content="Ahmed Maher | Digital Product Designer & Builder" />
+    <meta property="twitter:description" content="I design and build digital products with modern AI tools — websites, short videos, and Notion systems. Available for freelance work." />
     <meta property="twitter:image" content="https://medomaher01.github.io/Portfolio-Project/Image/Logo.png">
     
     <!-- Fonts -->
@@ -83,6 +83,7 @@
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -95,7 +96,7 @@
         <article class="about-me">
           <div class="about-text">
             <h1 id="about-heading">About Me</h1>
-            <p>Loading...</p>
+            <p>Ahmed Maher — Digital Product Designer &amp; Builder. I design and build digital products with modern AI tools: websites &amp; portfolios, short-form videos, and Notion systems. Available for freelance work — <a href="mailto:0xahmedmaher@gmail.com">0xahmedmaher@gmail.com</a></p>
             <a href="my-journey.html" aria-label="View my professional journey">
               <button class="btn" aria-label="Navigate to My Journey page">
                 <span>My Journey</span>
@@ -116,7 +117,21 @@
       <section id="projects" class="projects-section" aria-labelledby="projects-heading">
         <h2 id="projects-heading">Featured Projects</h2>
         <div class="scrolling-wrapper" role="list">
-          <!-- Projects will be dynamically loaded here -->
+          <!-- Static fallback cards (replaced by JavaScript with live data) -->
+          <a href="project.html?id=project-phoenix-homelab" class="project-card" role="listitem" aria-label="View Project Phoenix: Transforming Old Android into a Linux Home Server project">
+            <div class="card-icon" aria-hidden="true">
+              <img src="image/logo Project Phoenix.png" alt="" />
+            </div>
+            <h3>Project Phoenix: Transforming Old Android into a Linux Home Server</h3>
+            <p>An engineering experiment to upcycle e-waste into a fully functional 24/7 Home Lab &amp; NAS</p>
+          </a>
+          <a href="project.html?id=web-portfolio" class="project-card" role="listitem" aria-label="View Personal Portfolio Website project">
+            <div class="card-icon" aria-hidden="true">
+              <img src="image/Logo.png" alt="" />
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>Responsive portfolio showcasing skills and projects</p>
+          </a>
         </div>
         <div style="text-align: center; margin-top: 2rem;">
           <a href="projects.html" aria-label="View all projects">
@@ -126,11 +141,51 @@
           </a>
         </div>
       </section>
+          <!-- Services Section -->
+      <section id="services" class="projects-section" aria-labelledby="services-heading">
+        <h2 id="services-heading">Services</h2>
+        <div class="scrolling-wrapper" role="list">
+          <div class="project-card" role="listitem">
+            <div class="card-icon" aria-hidden="true"><span style="font-size: 2rem;">🌐</span></div>
+            <h3>Websites &amp; Portfolios</h3>
+            <p>Personal portfolios and landing pages for small businesses — designed, built, and published for you, ready to share with clients.</p>
+          </div>
+          <div class="project-card" role="listitem">
+            <div class="card-icon" aria-hidden="true"><span style="font-size: 2rem;">🎬</span></div>
+            <h3>Short-Form Video Editing</h3>
+            <p>Reels, Shorts, and TikTok edits for content creators — strong hooks, captions, and music, with fast turnaround.</p>
+          </div>
+          <div class="project-card" role="listitem">
+            <div class="card-icon" aria-hidden="true"><span style="font-size: 2rem;">🧭</span></div>
+            <h3>Notion Systems</h3>
+            <p>A complete Notion workspace built around your life or business — dashboards, tasks, habits, and libraries, all connected.</p>
+          </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+          <p style="margin-bottom: 1rem;">Have a project in mind? Let's work together.</p>
+          <a href="mailto:0xahmedmaher@gmail.com" aria-label="Email Ahmed Maher for work">
+            <button class="btn btn-primary">
+              <span>Hire Me — 0xahmedmaher@gmail.com</span>
+            </button>
+          </a>
+        </div>
+      </section>
     </main>
     
     <!-- Footer -->
     <footer id="contact" role="contentinfo">
-      <!-- Footer will be dynamically loaded here -->
+      <!-- Static fallback (replaced by JavaScript with live data) -->
+      <p>
+        <strong>Get In Touch</strong><br />
+        Email: <a href="mailto:anshtaun00@gmail.com">anshtaun00@gmail.com</a>
+      </p>
+      <p style="margin-top: 1rem;">
+        <a href="https://github.com/MedoMaher01" target="_blank" rel="noopener noreferrer" aria-label="Visit my GitHub profile">GitHub</a> |
+        <a href="https://linkedin.com/in/x0maro" target="_blank" rel="noopener noreferrer" aria-label="Visit my LinkedIn profile">LinkedIn</a>
+      </p>
+      <p style="margin-top: 1rem; font-size: 0.875rem; opacity: 0.8;">
+        &copy; 2026 Ahmed Maher. All rights reserved.
+      </p>
     </footer>
     
     <!-- Initialize Page -->
